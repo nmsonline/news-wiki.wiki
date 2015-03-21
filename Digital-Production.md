@@ -13,3 +13,5 @@ We have to tell stories brilliantly as they happen in a way that is tailored to 
 We must be distinctive. There are so many aggregators and new competitors out there that we have to stand out by focusing on our original journalism, the strength of our video and the quality of our analysis. As well as telling people what has happened, we need to tell them what it means.
 
 We have to maximise our advantage in video. Everyone is now trying to move aggressively into video as the demand from users and advertisers grows every day. We have a fantastic advantage here because of the strength of our newsgathering and our production skills.
+
+We have to make sure we own this area – and Studio D is a big step in this direction, and will allow us to be more adventurous and creative in our approach to video production. Studio D is a new facility on the first floor, which is a multi-purpose space to enabling us to increase the volume and quality of video content for all Sky News platforms, but with a special focus on digital.
