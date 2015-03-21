@@ -16,6 +16,6 @@ Welcome to the Sky News Content Wiki.
 
 [Royalty](https://github.com/nmsonline/news-wiki/wiki/8-Royalty)
 
-[Military Ranks](https://github.com/nmsonline/news-wiki/wiki/10-Military Ranks)
+[Military Ranks](https://github.com/nmsonline/news-wiki/wiki/9-Military Ranks)
 
-[Referral Process](https://github.com/nmsonline/news-wiki/wiki/Referral-Process)
+[Referral Process](https://github.com/nmsonline/news-wiki/wiki/10-Referral-Process)
