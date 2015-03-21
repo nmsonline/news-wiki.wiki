@@ -47,4 +47,14 @@ TX on all platforms and social media.
 
 Step 9
 
-Social Media Producer to co-ordinate re- Tweeting of social media pick-up of story
+Social Media Producer to co-ordinate re- Tweeting of social media pick-up of story.
+
+
+The potential is huge, and it will grow. We have 3.7m fans, followers and subscribers on social media, and 11% of traffic to skynews.com is driven from social media (June 2014). Sky News has a strong relationship with each
+of the major social networks, which allows us to stay on top of the latest developments and gives us early access to new products and features.
+
+Social media can also be a very important part of our newsgathering because it can point us towards stories and give us reactions and quotes. Political leaders and pop stars often tweet things which become stories.
+
+But from a newsgathering perspective, it is vital to recognise that seeing something on Twitter or other social media doesn’t make it true unless we can authenticate stories using all the normal standards of journalistic accuracy.
+
+Never tweet or retweet something that you wouldn’t be prepared to put on other platforms, and alert the news desk to potential news lines you see on social media. Follow the Social Media Guidelines, which appear in the Sky News Editorial Guidelines.
