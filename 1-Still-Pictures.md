@@ -1,0 +1,3 @@
+The advantage digital news has over television is that the consumer is free to spend as much time as they like looking at it. This means complicated concepts that cannot easily be put across on screen, can be laid out for the user to digest in a way they can’t on a linear service.
+
+It means that the power of the still picture can be harnessed – particularly on tablet displays with super-sharp resolution. Sometimes stills are even better than video in their ability to capture a moment. Galleries of stills add a really important dimension to our coverage.
