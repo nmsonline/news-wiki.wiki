@@ -4,9 +4,13 @@ By the time we reached our 25th anniversary in 2014, we had become so much more 
 Sky News is a multi-platform, multi- product, news organisation which recognises the need for coverage on all of its platforms to:
 
 • Deliver breaking news with speed and accuracy
+
 • Provide coverage on all stories of the very highest quality
+
 • Give users a rich video experience on digital platforms as well as TV
+
 • Offer original journalism and penetrating analysis from our team of correspondents and specialists.
+
 
 In a congested media space, we have to be distinctive.
 
