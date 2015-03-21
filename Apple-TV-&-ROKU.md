@@ -1,0 +1,7 @@
+Over the Top services (OTT) are a new type of provision by Sky News to deliver literally “over the top” of mainstream platforms. In Sky News’ case, they can be found on the Apple TV and Roku boxes which connect a TV set to the Internet. We are also adding the Xbox and Samsung Smart TVs.
+
+The Sky News applications on these boxes offer a mixture of the live TV channel, plus an on-demand repertoire of long-form special programmes, our flagship shows like News at Ten, and shorter news videos. The audience split between live TV and on-demand is about 50-50.
+
+The most important aspect of the OTT platforms is that they allow us to reach a growing Sky News audience in North America, where connected boxes have been established for some time, and where there is a very large potential audience looking for an alternative to mainstream American TV news.
+
+Producers should be aware that because the video is on a TV screen, viewers are much more ready to watch full-length programmes than users of other digital services like PC, tablet and mobile. Well-produced international news is very popular. Our reports in early 2014 on the missing Malaysian plane and the crisis in Ukraine, did especially well in the United States. However, American domestic news is also well received, especially when covered by British reporters.
