@@ -15,3 +15,12 @@ We must be distinctive. There are so many aggregators and new competitors out th
 We have to maximise our advantage in video. Everyone is now trying to move aggressively into video as the demand from users and advertisers grows every day. We have a fantastic advantage here because of the strength of our newsgathering and our production skills.
 
 We have to make sure we own this area – and Studio D is a big step in this direction, and will allow us to be more adventurous and creative in our approach to video production. Studio D is a new facility on the first floor, which is a multi-purpose space to enabling us to increase the volume and quality of video content for all Sky News platforms, but with a special focus on digital.
+
+We have to merge our high-quality journalism with outstanding product development. The combination of editorial flair with innovative software engineering is crucial in enabling us to be successful.
+
+We also need strategic partnerships with the big players such as Apple, Facebook, Twitter and Google. Not everyone is going to spend all of their time with Sky News and we need the right partnerships to enable us to engage with audiences wherever they are. These partnerships create a portal through which news consumers can come to us.
+
+We have to be able to change course quickly. Things change very rapidly and we have to be ready to seize new opportunities as they arise.
+
+It is also very important that digital platforms promote coverage and programmes on the TV channel.
+The following sections offer further detail and guidance about how to make our range of digital products the very best that they can be.
